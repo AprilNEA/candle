@@ -59,6 +59,7 @@ fn criterion_benchmark(c: &mut Criterion) {
             GgmlDType::Q5_0,
             GgmlDType::Q5_1,
             GgmlDType::Q8_0,
+            GgmlDType::Q8_1,
             GgmlDType::Q2K,
             GgmlDType::Q3K,
             GgmlDType::Q4K,
